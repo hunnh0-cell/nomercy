@@ -687,6 +687,7 @@ body:has(dialog[open]) .coach-fab{display:none}
 .gal{display:grid;gap:8px 32px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
 .gal>div{display:grid;gap:10px;align-content:start;padding:16px 0 8px;border-top:1px solid var(--border);min-width:0}
 .gal h3{font-size:var(--fs-14)}
+[hidden]{display:none!important}
 .offline{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);left:50%;transform:translateX(-50%);z-index:70;display:flex;align-items:center;gap:8px;max-width:calc(100% - 32px);padding:10px 14px;border-radius:var(--r-md);background:var(--warning-soft);color:var(--foreground);border:1px solid var(--warning);font-size:var(--fs-14);box-shadow:var(--shadow)}
 .offline .i{color:var(--warning)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
